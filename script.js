@@ -72,3 +72,18 @@
 // } else{
 //     alert('O carro só pode ser elétrico');
 // }
+
+
+
+
+// condições com &&
+
+var nome = prompt('inserir nome');
+var sobrenome=prompt("Inserir sobrenome");
+
+if((nome!="") && (sobrenome !="")){
+    alert("nome: " + nome + "/nSobrenome:" + sobrenome);
+
+} else{ 
+    alert("Erro ao inserir sobrenome ")
+}
